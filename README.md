@@ -1,2 +1,2 @@
-##version control practice
-this project is maintained using git
+##ci
+continuous integration using git

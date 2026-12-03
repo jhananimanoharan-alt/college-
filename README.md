@@ -1,3 +1,2 @@
-# college-
-to implement clg activities
-#objective
+##version control practice
+this project is maintained using git
